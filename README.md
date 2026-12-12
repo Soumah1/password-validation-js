@@ -12,6 +12,10 @@ Le [script de validation](JS_validation_password) affiche les critères au momen
 | `Abc1` | Minuscule, majuscule et chiffre |
 | `Abcdefg1` | Les trois précédents et la longueur minimale de huit caractères |
 
+## Vérifier les transitions
+
+Dans une page qui intègre le script, saisir `Abcdefg1`, puis retirer le dernier caractère. Deux indicateurs doivent changer ensemble, celui du chiffre et celui de la longueur. Ajouter ensuite un huitième caractère alphabétique. Seul l’indicateur de longueur doit redevenir valide.
+
 ## Intégration
 
 Le champ doit porter l’identifiant `psw`. Le conteneur `message` regroupe les éléments `letter`, `capital`, `number` et `length`. Charger le script après ces éléments et définir les styles des classes `valid` et `invalid`.
